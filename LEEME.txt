@@ -1,0 +1,7 @@
+SALUDO NAVIDEÑO INTERACTIVO
+
+Incluye árbol con luces, nieve animada, mensaje navideño, sorpresa al tocar y música instrumental original.
+
+Para probar: descomprime el ZIP y abre index.html en un navegador.
+Para compartir por WhatsApp: publica la carpeta en GitHub Pages u otro hosting web y comparte el enlace.
+La música se inicia tocando el botón, porque los navegadores móviles bloquean normalmente la reproducción automática.
