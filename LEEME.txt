@@ -1,7 +1,5 @@
 SALUDO NAVIDEÑO INTERACTIVO
 
-Incluye árbol con luces, nieve animada, mensaje navideño, sorpresa al tocar y música instrumental original.
-
-Para probar: descomprime el ZIP y abre index.html en un navegador.
-Para compartir por WhatsApp: publica la carpeta en GitHub Pages u otro hosting web y comparte el enlace.
-La música se inicia tocando el botón, porque los navegadores móviles bloquean normalmente la reproducción automática.
+Sube index.html y la carpeta assets a la raíz del repositorio GitHub.
+La música es una versión instrumental original de campanitas de Jingle Bells (melodía tradicional de dominio público).
+La página intenta iniciar la música automáticamente; los navegadores pueden bloquear el audio hasta que la persona toque la pantalla o el botón de música.
