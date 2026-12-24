@@ -1,5 +1,1 @@
-SALUDO NAVIDEÑO ACTUALIZADO
-Sube a GitHub el contenido de esta carpeta (index.html, LEEME.txt y la carpeta assets).
-La música es una melodía instrumental original inspirada en el villancico tradicional Jingle Bells.
-La página intenta reproducirla al abrirse; algunos navegadores y teléfonos bloquean el autoplay.
-En ese caso, el visitante debe tocar una vez el botón de música.
+Versión que conserva el diseño navideño anterior: árbol CSS con luces, nieve, regalos y viejitos pascueros. Sin corazones, sin botón de sorpresa y sin botón de música. La música Jingle Bells intenta comenzar automáticamente; algunos navegadores bloquean el autoplay y requieren el primer toque en pantalla.
