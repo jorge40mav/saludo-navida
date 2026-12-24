@@ -1,36 +1,74 @@
-<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#082b22"><title>Un abrazo de Navidad 🎄</title>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#082f24">
+<title>¡Feliz Navidad!</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff8e8;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 8%,#287254,#0b3028 48%,#041713);overflow-x:hidden}
-.snow,.sparkles{position:fixed;inset:0;pointer-events:none;overflow:hidden}.flake{position:absolute;top:-20px;color:#fff;opacity:.8;animation:fall linear infinite;text-shadow:0 0 8px #fff}.spark{position:absolute;color:#ffe7a0;animation:twinkle 2s infinite alternate;text-shadow:0 0 12px #ffe7a0}
-@keyframes fall{to{transform:translateY(110vh) translateX(25px);opacity:.12}}@keyframes twinkle{to{opacity:.25;transform:scale(.65)}}
-main{position:relative;min-height:100vh;display:grid;place-items:center;padding:24px 14px}.card{position:relative;width:min(100%,650px);text-align:center;padding:30px 24px;border:1px solid #f8d982;border-radius:28px;background:linear-gradient(160deg,#062b22ed,#031c18f2);box-shadow:0 18px 65px #0009,inset 0 0 35px #e8c56a12;overflow:hidden}
-.card:before,.card:after{content:'✦  ❄  ✧  ❄  ✦';position:absolute;left:0;right:0;color:#e9c96e;letter-spacing:14px;font-size:17px;opacity:.75}.card:before{top:10px}.card:after{bottom:10px}
-.kicker{font:12px Arial;letter-spacing:3px;text-transform:uppercase;color:#f8d982;margin-top:13px}h1{font-size:clamp(2.3rem,9vw,4rem);margin:12px 0;color:#fff0c9;text-shadow:0 0 22px #f8d98288}.subtitle{line-height:1.5;color:#f4e8d0}
-.garland{font-size:26px;letter-spacing:7px;margin:8px 0;color:#f5d77c;text-shadow:0 0 12px #f5d77c}.tree-wrap{height:265px;position:relative;display:grid;place-items:center;margin:12px auto}.tree{position:relative;width:240px;height:250px;filter:drop-shadow(0 12px 12px #0007)}
-.layer{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:var(--w) solid transparent;border-right:var(--w) solid transparent;border-bottom:var(--h) solid #176b49}.a{top:12px;--w:58px;--h:86px}.b{top:62px;--w:82px;--h:100px;border-bottom-color:#145d40}.c{top:117px;--w:108px;--h:116px;border-bottom-color:#105238}.trunk{position:absolute;top:215px;left:calc(50% - 13px);width:26px;height:30px;background:#795037}.star{position:absolute;top:-8px;left:50%;transform:translateX(-50%);font-size:38px;color:#ffe68a;text-shadow:0 0 18px #ffe58a;animation:starshine 1.4s infinite alternate}@keyframes starshine{to{filter:brightness(1.7);transform:translateX(-50%) scale(1.18)}}
-.light{position:absolute;width:10px;height:10px;border-radius:50%;box-shadow:0 0 13px currentColor;background:currentColor;animation:blink 1s infinite alternate}@keyframes blink{to{opacity:.25;transform:scale(.65)}}
-.l1{top:65px;left:90px;color:#ffdc65}.l2{top:96px;left:128px;color:#ff7373;animation-delay:.3s}.l3{top:128px;left:72px;color:#75d9ff;animation-delay:.6s}.l4{top:154px;left:148px;color:#ffe47c;animation-delay:.2s}.l5{top:180px;left:94px;color:#ff8585;animation-delay:.8s}.l6{top:194px;left:132px;color:#9ce7b4;animation-delay:.4s}
-.gift{position:absolute;bottom:0;left:10px;font-size:38px;animation:bob 2s infinite ease-in-out}.gift2{position:absolute;bottom:0;right:10px;font-size:36px;animation:bob 2.3s infinite ease-in-out}@keyframes bob{50%{transform:translateY(-8px)}}
-.message{font-size:1.12rem;line-height:1.75;max-width:510px;margin:16px auto;color:#fff4df}.gold{color:#f8d982}button{border:0;border-radius:30px;padding:14px 24px;margin:8px 5px;background:linear-gradient(135deg,#ffe69a,#d6a541);color:#17372b;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 5px 18px #0004}button:hover{transform:translateY(-2px);filter:brightness(1.06)}
-#surprise{display:block;margin:18px auto 0;padding:18px 8px;border-top:1px solid #f8d98288;animation:show .6s ease}@keyframes show{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.note,footer{font:12px Arial;color:#c8ddcf;line-height:1.5}footer{margin:20px 0 12px}.bells{font-size:25px;letter-spacing:9px;margin:8px}
-@media(max-width:430px){.card{padding:26px 15px}.message{font-size:1.03rem}.tree-wrap{transform:scale(.94);margin:0 auto}.card:before,.card:after{letter-spacing:7px;font-size:14px}}
-</style></head><body><div class="snow" id="snow"></div><div class="sparkles" id="sparkles"></div><main><section class="card">
-<div class="kicker">🎅 Con cariño, en esta Navidad 🎅</div><h1>¡Feliz Navidad! 🎄</h1><div class="garland">🎅 ✨ 🎄 ✨ 🎅</div>
-<p class="subtitle">Que la magia de esta noche ilumine tu hogar y tu corazón.</p>
-<div class="tree-wrap"><div class="tree"><div class="star">★</div><div class="layer a"></div><div class="layer b"></div><div class="layer c"></div><div class="trunk"></div><i class="light l1"></i><i class="light l2"></i><i class="light l3"></i><i class="light l4"></i><i class="light l5"></i><i class="light l6"></i></div><div class="gift">🎁</div><div class="gift2">🎁</div></div>
-<div class="bells">🎅 🔔 ❄️ 🔔 🎅</div><p class="message">Que nunca falten la <span class="gold">salud</span>, el amor de la familia, los abrazos sinceros y la esperanza para comenzar nuevos caminos. Que cada pequeño momento se convierta en un recuerdo hermoso.</p>
-<div id="surprise"><div style="font-size:2.2rem">🎅 🌟 🎅</div><p class="message">Mi deseo para ti es que la paz acompañe tus días, que la alegría visite tu casa y que siempre tengas motivos para sonreír. ¡Un abrazo grande y los mejores deseos para ti y los tuyos!</p><p class="gold"><i>Con mucho cariño 🎅</i></p></div>
-<button id="musicBtn">🔔 Escuchar música navideña</button><p class="note" id="musicNote">Intentaremos iniciar la música al abrir la página. Si tu navegador bloquea la reproducción automática, toca el botón una vez.</p><audio id="music" loop preload="auto"><source src="assets/musica_navidad_original.wav" type="audio/wav"></audio>
-<div class="garland">🎅 🎄 ✨ 🎁 ✨ 🎄 🎅</div><footer>Que la alegría, la paz y el amor llenen tu hogar. ¡Felices fiestas! 🎅🎄</footer>
-</section></main>
+:root{--gold:#ffd978;--cream:#fff4d6;--green:#073629;--red:#b51f2b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,serif;
+background:radial-gradient(circle at 50% 10%,#176047 0,#082f24 42%,#031b16 100%);
+overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:1}
+.flake{position:absolute;top:-30px;color:#fff;font-size:18px;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.garland{height:48px;display:flex;justify-content:space-around;align-items:flex-start;
+border-bottom:3px solid #b38b35;position:relative;z-index:2;background:#06251d}
+.bulb{width:13px;height:18px;border-radius:50%;margin-top:5px;animation:glow 1.2s infinite alternate}
+.bulb:nth-child(4n+1){background:#ff4545;box-shadow:0 0 15px #ff4545}
+.bulb:nth-child(4n+2){background:#ffe66b;box-shadow:0 0 15px #ffe66b;animation-delay:.3s}
+.bulb:nth-child(4n+3){background:#65d9ff;box-shadow:0 0 15px #65d9ff;animation-delay:.6s}
+.bulb:nth-child(4n){background:#7df0a1;box-shadow:0 0 15px #7df0a1;animation-delay:.9s}
+@keyframes glow{from{opacity:.55;transform:scale(.85)}to{opacity:1;transform:scale(1.15)}}
+.card{position:relative;z-index:2;max-width:850px;margin:28px auto;padding:34px 28px 42px;
+text-align:center;border:2px solid #c5a34d;border-radius:22px;
+background:linear-gradient(145deg,rgba(3,43,32,.96),rgba(7,66,47,.94));
+box-shadow:0 0 35px #0008, inset 0 0 30px #c9a34a18}
+h1{font-size:clamp(2.5rem,8vw,5rem);color:var(--gold);margin:10px 0;text-shadow:0 0 18px #ffd97866}
+.subtitle{font-size:clamp(1.05rem,3vw,1.4rem);line-height:1.6;margin:16px auto 8px}
+.santa-row{display:flex;justify-content:space-around;align-items:center;font-family:system-ui;
+font-size:clamp(2.7rem,8vw,4.5rem);margin:10px 0}
+.tree{font-family:system-ui;font-size:clamp(7rem,24vw,13rem);line-height:1.05;
+filter:drop-shadow(0 0 18px #ffe66b66);margin:0}
+.message{max-width:700px;margin:10px auto 24px;font-size:clamp(1.1rem,3.2vw,1.5rem);line-height:1.75}
+.divider{height:1px;background:linear-gradient(90deg,transparent,#d5b45c,transparent);margin:26px 0}
+.wishes{font-size:clamp(1.05rem,3vw,1.35rem);line-height:1.8;max-width:720px;margin:auto}
+.music-note{font-family:system-ui;color:var(--gold);font-size:1rem;margin-top:20px}
+button{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(120deg,#ffe89a,#d9a83f);
+color:#173326;font-weight:700;font-size:1rem;cursor:pointer;margin-top:18px}
+button:hover{transform:translateY(-2px)}
+.small{font:14px system-ui;color:#d9e8dc;margin-top:12px}
+@media(max-width:600px){.card{margin:14px 10px;padding:24px 16px}.garland{height:38px}}
+</style>
+</head>
+<body>
+<div class="garland" aria-hidden="true">
+<script>for(let i=0;i<28;i++)document.write('<span class="bulb"></span>');</script>
+</div>
+<div class="snow" id="snow"></div>
+<main class="card">
+  <h1>¡Feliz Navidad!</h1>
+  <div class="santa-row" aria-hidden="true"><span>🎅</span><span>🎄</span><span>🎅</span></div>
+  <p class="subtitle">Que la magia de esta Navidad ilumine tu hogar y llene de alegría cada rincón.</p>
+  <div class="tree" aria-hidden="true">🎄</div>
+  <p class="message">Que nunca falten la salud, el amor de la familia, los abrazos sinceros y la esperanza para comenzar nuevos caminos. Que cada pequeño momento se convierta en un recuerdo hermoso.</p>
+  <div class="santa-row" aria-hidden="true"><span>🎁</span><span>🤶</span><span>🎁</span></div>
+  <div class="divider"></div>
+  <p class="wishes">Mi deseo para ti y los tuyos es que la paz acompañe sus días, que la alegría visite su casa y que siempre tengan motivos para sonreír. ¡Que disfruten una Navidad llena de cariño y momentos especiales!</p>
+  <p class="music-note">♫ Jingle Bells — melodía navideña instrumental</p>
+  <p class="small" id="musicHelp">♫ La música comienza automáticamente cuando el navegador lo permite.</p>
+</main>
+<audio id="music" src="assets/jingle_bells_original.wav" preload="auto" loop></audio>
 <script>
-const snow=document.getElementById('snow');for(let i=0;i<55;i++){let f=document.createElement('span');f.className='flake';f.textContent=['❄','❅','✻'][Math.floor(Math.random()*3)];f.style.left=Math.random()*100+'%';f.style.fontSize=(9+Math.random()*15)+'px';f.style.animationDuration=(7+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*15)+'s';snow.appendChild(f)}
-const sparkles=document.getElementById('sparkles');for(let i=0;i<22;i++){let s=document.createElement('span');s.className='spark';s.textContent='✦';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*15)+'px';s.style.animationDelay=(Math.random()*2)+'s';sparkles.appendChild(s)}
-const audio=document.getElementById('music'),btn=document.getElementById('musicBtn'),note=document.getElementById('musicNote');
-async function startMusic(){try{await audio.play();btn.textContent='Ⅱ Pausar música';note.textContent='Sonando: Jingle Bells (versión instrumental de campanitas).';return true}catch(e){note.textContent='Tu navegador bloqueó el inicio automático. Toca “Activar música navideña” para escucharla.';return false}}
-window.addEventListener('load',()=>{startMusic()});
-btn.onclick=async()=>{if(audio.paused){await startMusic()}else{audio.pause();btn.textContent='🔔 Escuchar música navideña';note.textContent='Música pausada.'}};
-// Si el navegador bloqueó el autoplay, el primer toque en cualquier parte inicia la música.
-const firstTap=async()=>{if(audio.paused){const ok=await startMusic();if(ok){document.removeEventListener('pointerdown',firstTap)}}};document.addEventListener('pointerdown',firstTap);
-</script></body></html>
+const snow=document.getElementById('snow');
+for(let i=0;i<45;i++){const f=document.createElement('span');f.className='flake';f.textContent=['❄','❅','✻'][i%3];f.style.left=Math.random()*100+'%';f.style.animationDuration=(7+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*15)+'s';f.style.fontSize=(10+Math.random()*15)+'px';snow.appendChild(f);}
+const music=document.getElementById('music');
+async function playMusic(){try{await music.play();}catch(e){/* El navegador puede bloquear el audio automático. */}}
+window.addEventListener('load',playMusic);
+// Sin botón visible: si el navegador bloquea el autoplay, el primer toque/clic en cualquier parte inicia la música.
+document.addEventListener('pointerdown',()=>{if(music.paused)playMusic();},{once:true});
+</script>
+</body>
+</html>
