@@ -1,5 +1,5 @@
 SALUDO NAVIDEÑO INTERACTIVO
 
-Sube index.html y la carpeta assets a la raíz del repositorio GitHub.
-La música es una versión instrumental original de campanitas de Jingle Bells (melodía tradicional de dominio público).
-La página intenta iniciar la música automáticamente; los navegadores pueden bloquear el audio hasta que la persona toque la pantalla o el botón de música.
+Sube el contenido de esta carpeta al repositorio GitHub saludo-navida (index.html y la carpeta assets).
+La página muestra todo el mensaje desde que abre. La música intenta comenzar automáticamente; algunos navegadores bloquean el autoplay y en ese caso basta tocar “Escuchar música navideña”.
+La decoración usa motivos navideños y viejitos pascueros, sin corazones.
